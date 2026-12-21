@@ -1,0 +1,19 @@
+# 本地构建产物
+build/
+*.exe
+*.o
+*.obj
+*.d
+*.pdb
+*.ilk
+*.dll
+*.a
+*.lib
+
+# 大规模基准数据与外排数据只保存在本地，不纳入 Git
+exp/exp4/data/benchmark/
+exp/exp4/data/external/
+
+# 本地运行生成的排序清单
+sorted.txt
+exp/exp4/sorted*.txt
